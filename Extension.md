@@ -1,24 +1,24 @@
 ## How does extensions works?
 Grace loads the extensions automatically at start. In `__main__.py`, the bot gets all acceptable modules in the `extensions` folder by calling `get_extensions` located in `utils/extensions.py` and pass the extensions to the bot's method `load_extensions`. 
 
-## How to add an extensions?
-All extensions are located in the `extensions` folder. To add your own extension, add your `extension_name.py` to the `extensions` folder. Call your extension differently from other extension and choose a explicite name for it. For [example](#a-more-realistic-example-for-a-cog), a simple calculator extension could be called `simple calculator`. If your extension needs multiple file to work, add your extension in a folder with named after your extension script name. This folder will  contains all your extension script. 
+## How to add an extension?
+All extensions are located in the `extensions` folder. To add your own extension, add your `extension_name.py` to the `extensions` folder. Call your extension differently from other extensions and choose an explicite name for it. For [example](#a-more-realistic-example-for-a-cog), a simple calculator extension could be called `simple calculator`. If your extension needs multiple files to work, add your extension in a folder named after your extension script. 
 
-Note that each extension should have only one cog and one setup function.
+### Create a cog.
+A cog is a simple [python class](https://docs.python.org/3/tutorial/classes.html) that inherit from the [**commands.Cog**](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) object of **discord.py**. 
 
-## Create your extension's cog.
-A cog is a simple [python class](https://docs.python.org/3/tutorial/classes.html) that inherit from the [**commands.Cog**](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) object of discord.py. 
-
-The class name should be the same as the file name ([example](#examples)). The cog should have a `bot` attribute that is pass to the constructor.
+The class name should be the same as the extension name ([example](#examples)). The cog should have a `bot` attribute that is passed to the constructor.
 
 <br></br>
-In order for the extension to be loaded, the cog file needs a `setup` function at the end of the script.
+In order for the extension to be loaded, the extension needs a `setup` function at the end of the extension script.
 ```python
 def setup(bot):
     bot.add_cog(CogName(bot))
 ```
 
-## Extension guidelines
+Note that each extension should have only one cog and one setup function.
+
+### Extension guidelines
 - A Cog **must** have it's own file.
 - An extension **must** provide a collection of similar commands or functionalities. For example, a math extension shouldn't implement a command unrelated to mathematics. 
 - An extension **must** have a `setup` (only one) function or it won't be loaded by the bot.
