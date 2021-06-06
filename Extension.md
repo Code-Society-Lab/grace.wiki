@@ -75,7 +75,7 @@ class SimpleCalculator(Cog):
     async def divide(self, ctx, dividend, divisor):
         product = dividend / divisor
 
-        await ctx.send(f"{dividend} ÷ {divisor} = {dividend}")
+        await ctx.send(f"{dividend} ÷ {divisor} = {product}")
 
 
 def setup(bot):
