@@ -4,7 +4,7 @@ Welcome to the **grace** wiki! (Please note that the wiki is still in developmen
 - [**CONTRIBUTING**](https://github.com/Code-Society-Lab/grace/blob/main/docs/CONTRIBUTING.md)
 
 ## Development
-- [How to contribute to the development](https://github.com/Code-Society-Lab/grace/blob/main/docs/CONTRIBUTING.md)
+- [Contribute to the development](https://github.com/Code-Society-Lab/grace/blob/main/docs/CONTRIBUTING.md)
   - [Adding an extension](https://github.com/Code-Society-Lab/grace/wiki/extension)
 
 
