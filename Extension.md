@@ -1,8 +1,8 @@
 ## How does extensions works?
-Grace loads the extensions automatically at start. In `__main__.py`, the bot gets all acceptable modules in the `extensions` folder by calling `get_extensions` located in `utils/extensions.py` and pass the extensions to the bot's method `load_extensions`. 
+Grace loads the extensions automatically at start. In `start` (`bot/grace.py`), the bot fetches all modules in the `extensions` package and pass them to the `load_extensions` method. 
 
 ## How to add an extension?
-All extensions are located in the `extensions` folder. To add your own extension, add your `extension_name.py` to the `extensions` folder. Call your extension differently from other extensions and choose an explicite name for it. For [example](#a-more-realistic-example-for-a-cog), a simple calculator extension could be called `simple calculator`. If your extension needs multiple files to work, add your extension in a folder named after your extension script. 
+All extensions are located in the `extensions` package. To add your own extension, add your `extension_name.py` to the `extensions` folder. Call your extension differently from other extensions and choose an explicite name that represent it's functionality. For [example](#a-more-realistic-example-for-a-cog), a simple calculator extension could be called `simple_calculator`. By convention, we also ask that each extension ends with `_cog`, thus our simply calculator extension would become `simple_extension_cog`. If your extension needs multiple files to work, add your extension in a folder named after your extension, without `_cog` at the end`, (ex. `simple_calculator`).  
 
 ### Create a cog.
 A cog is a simple [python class](https://docs.python.org/3/tutorial/classes.html) that inherit from the [**commands.Cog**](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) object of **discord.py**. 
@@ -13,7 +13,7 @@ The class name should be the same as the extension name ([example](#examples)). 
 In order for the extension to be loaded, the extension needs a `setup` function at the end of the extension script.
 ```python
 def setup(bot):
-    bot.add_cog(CogName(bot))
+    bot.add_cog(ExtensionNameCog(bot))
 ```
 
 Note that each extension should have only one cog and one setup function.
@@ -27,11 +27,11 @@ Note that each extension should have only one cog and one setup function.
 
 ## Examples
 #### A simple generic example of the structure of a cog.
-_`cog_name.py`_
+_`extension_name_cog.py`_
 ```python
 from discord.ext.commands import Cog, command
         
-class CogName(Cog):
+class ExtensionNameCog(Cog):
     def __init__(self, bot):
         self.bot = bot
         
@@ -41,7 +41,7 @@ class CogName(Cog):
 
 
 def setup(bot):
-    bot.add_cog(CogName(bot))
+    bot.add_cog(ExtensionNameCog(bot))
 ```
 
 #### A more realistic example for a cog.
@@ -49,7 +49,7 @@ _`simple_calculator.py`_
 ```python
 from discord.ext.commands import Cog, command
         
-class SimpleCalculator(Cog):
+class SimpleCalculatorCog(Cog):
     def __init__(self, bot):
         self.bot = bot
         
@@ -79,5 +79,5 @@ class SimpleCalculator(Cog):
 
 
 def setup(bot):
-    bot.add_cog(SimpleCalculator(bot))
+    bot.add_cog(SimpleCalculatorCog(bot))
 ```
