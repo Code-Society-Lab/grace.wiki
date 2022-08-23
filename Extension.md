@@ -2,17 +2,28 @@
 Grace loads the extensions automatically at start. In `start` (`bot/grace.py`), the bot fetches all modules in the `extensions` package and pass them to the `load_extensions` method. 
 
 ## How to add an extension?
-All extensions are located in the `bot/extensions` package. To add your own, simply add your a Python module the `extensions` package. Name it differently from other extensions and choose an explicite name that describes what it does. For [example](#a-more-realistic-example-for-a-cog), a simple calculator extension could be called `simple_calculator`. By convention, we also ask that each extension ends with `_cog`, thus our simple calculator extension would become `simple_extension_cog`. 
+All extensions are located in the `bot/extensions` package. To add your own, simply add your a Python module the `extensions` package.  
+
+Naming convention
+- All names must respect the [PEP8](https://peps.python.org/pep-0008/).
+
+- The name of the module must descriptive. Ex `simple_calcilator`
+
+- Cog names must end with `cog`. Ex. `simple_calculator_cog`
 
 If your extension needs multiple files to work, add your extension in a package named after your extension, without `_cog` at the end, (ex. `simple_calculator`).  
 
-### Create a cog.
-A cog is a simple [python class](https://docs.python.org/3/tutorial/classes.html) that inherit from the [**commands.Cog**](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) object of **discord.py**. 
+You can see a more concrete example of a cog module [here](#a-more-realistic-example-for-a-cog).
 
-The class name should be the same as the extension name ([example](#examples)). The cog should have a `bot` attribute that is passed to the constructor.
+### Create a cog.
+A cog is a simple [python class](https://docs.python.org/3/tutorial/classes.html) that inherit from the [**commands.Cog**](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) class.
+
+Naming convention
+- The cog's class name must be the same as the module name. Ex. `simple_calculator_cog` and SimpleCalculatorCog`
 
 <br></br>
 In order for the extension to be loaded, the extension needs a `setup` function at the end of the extension script.
+
 ```python
 def setup(bot):
     bot.add_cog(ExtensionNameCog(bot))
