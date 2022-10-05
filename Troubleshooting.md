@@ -2,8 +2,13 @@ Since we cannot test on every platform, here is some fixes for errors we've stum
 
 > Please, try to fix your issue yourself before asking for help. 
 
+# Miscs
+### "Command not found" when executing grace## 
+If you get a similar message when executing `grace [command]` and you are sure that you installed Grace correctly by running 
+`pip install -e .` from the project root directory, try executing the script manually by doing `python bin/grace [command]`
+
 # MacOS
-## SSL certificat verify failed
+### SSL certificat verify failed
 If you ran into this issue while installing ntlk or when simply running grace do those steps.
 ```
 1. Open a terminal
