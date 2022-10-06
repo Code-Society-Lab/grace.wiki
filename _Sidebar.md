@@ -1,4 +1,4 @@
-# Getting Started
+# Quick access
 - [Introduction](https://github.com/Code-Society-Lab/grace/wiki#introduction)
 - [Requirements and Dependencies](https://github.com/Code-Society-Lab/grace/wiki#requirements-and-dependencies)
    - [Python Installation](https://github.com/Code-Society-Lab/grace/wiki#python-installation)
