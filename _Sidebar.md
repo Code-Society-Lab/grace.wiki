@@ -7,6 +7,6 @@
        - [Create and Activate your Virtual Environment](https://github.com/Code-Society-Lab/grace/wiki#create-and-activate-your-virtual-environment)
 
     - [Installing Dependencies](https://github.com/Code-Society-Lab/grace/wiki#installing-dependencies)
-       - [Development Installation (recommended)]
+       - [Development Installation (recommended)](#development-installation-recommended)
        - [https://github.com/Code-Society-Lab/grace/wiki#production-installation](https://github.com/Code-Society-Lab/grace/wiki#development-installation-recommended)
 - [Configuration](#configuration)
