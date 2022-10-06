@@ -18,8 +18,7 @@ To set up the connection to your database, update or create `config/database.cfg
 | host | Database server’s hostname | MySQL, PostgreSQL, Oracle, Microsoft SQL Server |
 | port | Database server’s port | MySQL, PostgreSQL, Oracle, Microsoft SQL Server |
 | database | Database name | * |
-| url | Complete database URL 
-(Bypass configurations) | * |
+| url | Complete database URL (Bypass configurations) | * |
 
 ## **Examples**
 
