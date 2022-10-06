@@ -27,7 +27,7 @@ Below you will find a few example using the most common databases dialects. All 
 
 ### **SQLite**
 
-```
+```ini
 [database.development]
 adapter = sqlite
 database = grace_development.db
@@ -35,7 +35,7 @@ database = grace_development.db
 
 ### **MySQL/MariaDB**
 
-```
+```ini
 [database.development]
 adapter = mysql
 host = localhost
@@ -47,7 +47,7 @@ password = GraceHopper1234
 
 ### **PostgreSQL**
 
-```
+```ini
 [database.development]
 adapter = postgresql
 host = localhost
