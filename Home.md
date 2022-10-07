@@ -182,15 +182,15 @@ grace
 
 ## Extensions
 
-[Extension](https://github.com/Code-Society-Lab/grace/wiki#Extension)
+[Extension](https://github.com/Code-Society-Lab/grace/wiki/Extension)
 
 ## Model
 
-[Model](https://github.com/Code-Society-Lab/grace/wiki#Model)
+[Model](https://github.com/Code-Society-Lab/grace/wiki/Model)
 
 ## Migration
 
-[Migration](https://github.com/Code-Society-Lab/grace/wiki#Migration)
+[Migration](https://github.com/Code-Society-Lab/grace/wiki/Migration)
 
 # Contributing
 
