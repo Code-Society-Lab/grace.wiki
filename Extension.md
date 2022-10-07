@@ -19,7 +19,7 @@ You can see a more concrete example of a cog module [here](#a-more-realistic-exa
 A cog is a simple [python class](https://docs.python.org/3/tutorial/classes.html) that inherit from the [**commands.Cog**](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) class.
 
 Naming convention
-- The cog's class name must be the same as the module name. Ex. `simple_calculator_cog` and SimpleCalculatorCog`
+- The cog's class name must be the same as the module name. Ex. `simple_calculator_cog` and `SimpleCalculatorCog`
 
 <br></br>
 In order for the extension to be loaded, the extension needs a `setup` function at the end of the extension script.
