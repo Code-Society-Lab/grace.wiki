@@ -2,7 +2,7 @@
 Grace loads the extensions automatically at start. In `start` (`bot/grace.py`), the bot fetches all modules in the `extensions` package and pass them to the `load_extensions` method. 
 
 ## How to add an extension?
-All extensions are located in the `bot/extensions` package. To add your own, simply add your a Python module the `extensions` package.  
+All extensions are located in the `bot/extensions` package. To add your own, simply create a new module in the `extensions` package.  
 
 Naming convention
 - All names must respect the [PEP8](https://peps.python.org/pep-0008/).
