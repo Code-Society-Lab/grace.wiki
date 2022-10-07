@@ -7,7 +7,7 @@ All extensions are located in the `bot/extensions` package. To add your own, sim
 Naming convention
 - All names must respect the [PEP8](https://peps.python.org/pep-0008/).
 
-- The name of the module must descriptive. Ex `simple_calcilator`
+- The name of the module must descriptive. Ex `simple_calculator`
 
 - Cog names must end with `cog`. Ex. `simple_calculator_cog`
 
