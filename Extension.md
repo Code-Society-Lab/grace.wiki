@@ -68,25 +68,25 @@ class SimpleCalculatorCog(Cog):
     def __init__(self, bot):
         self.bot = bot
         
-    @commands.command(help='Add two number together', usage='add <addend> <addend>')
+    @command(help='Add two number together', usage='add <addend> <addend>')
     async def add(self, ctx, first_addend, second_addend):
         sum = first_addend + second_addend
 
         await ctx.send(f"{first_addend} + {second_addend} = {sum}")
 
-    @commands.command(help='Subtract a number from the other', usage='subtract <minuend> <subtrahend>')
+    @command(help='Subtract a number from the other', usage='subtract <minuend> <subtrahend>')
     async def subtract(self, ctx, minuend, subtrahend):
         difference = minuend - subtrahend
 
         await ctx.send(f"{minuend} - {subtrahend} = {difference}")
 
-    @commands.command(help='Multiply a number by another one', usage='multiply <multiplicand> <multiplier>')
+    @command(help='Multiply a number by another one', usage='multiply <multiplicand> <multiplier>')
     async def multiply(self, ctx, multiplicand, multiplier):
         product = multiplicand * multiplier
 
         await ctx.send(f"{multiplicand} x {multiplier} = {product}")
 
-    @commands.command(help='Divide a number by another one', usage='divide <dividend> <divisor>')
+    @command(help='Divide a number by another one', usage='divide <dividend> <divisor>')
     async def divide(self, ctx, dividend, divisor):
         product = dividend / divisor
 
