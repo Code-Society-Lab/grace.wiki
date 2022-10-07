@@ -33,7 +33,7 @@ Note that each extension should have only one cog and one setup function.
 
 ### Extension guidelines
 - A Cog **must** have it's own file.
-- An extension **must** provide a collection of similar commands or functionalities. For example, a math extension shouldn't implement a command unrelated to mathematics. 
+- An extension **must** provide a collection of similar commands or functionalities. For example, a calculator extension shouldn't implement a command unrelated to a calculator. 
 - An extension **must** have a `setup` (only one) function or it won't be loaded by the bot.
 - Commands **must** have an `help` and `usage`  parameter.
 - If your commands risk or have the same names as other command, create a command [group](https://discordpy.readthedocs.io/en/stable/ext/commands/api.html?highlight=group#discord.ext.commands.group).
