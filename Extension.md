@@ -44,6 +44,7 @@ _`extension_name_cog.py`_
 ```python
 from discord.ext.commands import Cog, command
         
+
 class ExtensionNameCog(Cog):
     def __init__(self, bot):
         self.bot = bot
