@@ -64,14 +64,14 @@ Environment variables can be used to dynamically populate the configuration file
 
 Consider an environment variable named `DATABASE_URL`  containing `sqlite:///grace_development.db` 
 
-```bash
+```ini
 [database.development]
 url = ${DATABASE_URL}
 ```
 
 Will be read as 
 
-```bash
+```ini
 [database.development]
 url = sqlite:///grace_development.db
 ```
