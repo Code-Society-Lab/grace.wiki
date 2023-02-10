@@ -92,6 +92,9 @@ Don’t forget to invite you bot into your discord server to test it.
 
 > 🚨 DO NOT SHARE YOUR TOKEN OR `.env` WITH ANYONE. [In case of accidental reveal, reset it as soon as possible.](https://support-dev.discord.com/hc/en-us/articles/6470840524311-Why-can-t-I-copy-my-bot-s-token-)
 
+The bot also requires discord `Privileged Gateway Intents` to be enabled. To do so, in your discord bot dashboard, got to the `bot` tab on the menu to the right and enable `PRESENCE INTENT`, `SERVER MEMBERS INTENT` and `MESSAGE CONTENT INTENT`. 
+
+![image](https://user-images.githubusercontent.com/49426163/218136910-a261b01a-d5d1-4f1e-8796-f62481e5a2c4.png)
 
 ## Database
 
