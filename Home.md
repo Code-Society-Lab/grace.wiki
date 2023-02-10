@@ -117,15 +117,13 @@ grace [-h] [-e {production,development,test}] [--sync | --no-sync] [command]
 
 **Commands**
 
-| Commands                         | Description                                      |
-| -------------------------------- | ------------------------------------------------ |
-| start                            | Starts the bot (ctrl+c to stop)                  |
-| db create                        | Creates the database and the tables              |
-| db drop                          | Deletes, create and seeds the database.          |
-| DANGEROUS: All data will be lost |                                                  |
-| db seed                          | Seeds the tables (Initialize the default values) |
-| db reset                         | Deletes, create and seeds the database.          |
-| DANGEROUS: All data will be lost |                                                  |
+| Commands                         | Description                                      | Notes                                |
+| -------------------------------- | ------------------------------------------------ | ------------------------------------ |
+| start                            | Starts the bot (ctrl+c to stop)                  |                                      |
+| db create                        | Creates the database and the tables              |                                      |
+| db drop                          | Deletes, create and seeds the database.          | **DANGEROUS**: All data will be lost |
+| db seed                          | Seeds the tables (Initialize the default values) |                                      |
+| db reset                         | Deletes, create and seeds the database.          | **DANGEROUS**: All data will be lost |
 
 **Options**
 
