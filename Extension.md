@@ -42,14 +42,14 @@ Note that each extension should have only one cog and one setup function.
 #### A simple generic example of the structure of a cog.
 _`extension_name_cog.py`_
 ```python
-from discord.ext.commands import Cog, command
+from discord.ext.commands import Cog, hybrid_command
         
 
 class ExtensionNameCog(Cog):
     def __init__(self, bot):
         self.bot = bot
         
-    @commands.command(help='Explain what is this command', usage='How to use this command')
+    @hybrid_command(help='Explain what is this command', usage='How to use this command')
     async def my_command(self, ctx):
         # do something here
 
@@ -61,32 +61,32 @@ def setup(bot):
 #### A more realistic example for a cog.
 _`simple_calculator_cog.py`_
 ```python
-from discord.ext.commands import Cog, command
+from discord.ext.commands import Cog, hybrid_command
         
 
 class SimpleCalculatorCog(Cog):
     def __init__(self, bot):
         self.bot = bot
         
-    @command(help='Add two number together', usage='add <addend> <addend>')
+    @hybrid_command(help='Add two number together', usage='add <addend> <addend>')
     async def add(self, ctx, first_addend, second_addend):
         sum = first_addend + second_addend
 
         await ctx.send(f"{first_addend} + {second_addend} = {sum}")
 
-    @command(help='Subtract a number from the other', usage='subtract <minuend> <subtrahend>')
+    @hybrid_command(help='Subtract a number from the other', usage='subtract <minuend> <subtrahend>')
     async def subtract(self, ctx, minuend, subtrahend):
         difference = minuend - subtrahend
 
         await ctx.send(f"{minuend} - {subtrahend} = {difference}")
 
-    @command(help='Multiply a number by another one', usage='multiply <multiplicand> <multiplier>')
+    @hybrid_command(help='Multiply a number by another one', usage='multiply <multiplicand> <multiplier>')
     async def multiply(self, ctx, multiplicand, multiplier):
         product = multiplicand * multiplier
 
         await ctx.send(f"{multiplicand} x {multiplier} = {product}")
 
-    @command(help='Divide a number by another one', usage='divide <dividend> <divisor>')
+    @hybrid_command(help='Divide a number by another one', usage='divide <dividend> <divisor>')
     async def divide(self, ctx, dividend, divisor):
         product = dividend / divisor
 
