@@ -25,8 +25,8 @@ Naming convention
 In order for the extension to be loaded, the extension needs a `setup` function at the end of the extension script.
 
 ```python
-def setup(bot):
-    bot.add_cog(ExtensionNameCog(bot))
+async def setup(bot):
+    await bot.add_cog(ExtensionNameCog(bot))
 ```
 
 Note that each extension should have only one cog and one setup function.
@@ -54,8 +54,8 @@ class ExtensionNameCog(Cog):
         # do something here
 
 
-def setup(bot):
-    bot.add_cog(ExtensionNameCog(bot))
+async def setup(bot):
+    await bot.add_cog(ExtensionNameCog(bot))
 ```
 
 #### A more realistic example for a cog.
@@ -93,6 +93,6 @@ class SimpleCalculatorCog(Cog):
         await ctx.send(f"{dividend} ÷ {divisor} = {product}")
 
 
-def setup(bot):
-    bot.add_cog(SimpleCalculatorCog(bot))
+async def setup(bot):
+    await bot.add_cog(SimpleCalculatorCog(bot))
 ```
