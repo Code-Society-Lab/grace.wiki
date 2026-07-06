@@ -12,7 +12,7 @@ Working on Grace is fairly easy and you don’t need to be an “expert”, but 
 
 ## Python Installation
 
-Grace requires [Python 3.12](https://www.python.org/downloads/release/python-312/) or higher but we recommend using the latest version as we try to keep it updated as much as possible. Download Python [here](https://www.python.org/downloads/).
+Grace requires Python 3.12 or higher but we recommend using the latest version as we try to keep it updated as much as possible. Download Python [here](https://www.python.org/downloads/).
 
 If you’re not familiar with Python, they offer a collection of useful [tutorials](https://docs.python.org/3/tutorial/index.html)  for beginner, intermediate, and advanced programmers. You can also find more information about Python through their [documentation](https://www.python.org/doc/).
 
