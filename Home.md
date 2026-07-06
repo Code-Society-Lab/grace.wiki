@@ -59,7 +59,7 @@ When working on Grace, you want the [installation to be editable](https://packag
 **Command**
 
 ```bash
-pip install -e .
+pip install -e .[dev]
 ```
 
 **Example**
