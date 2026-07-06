@@ -228,6 +228,7 @@ When you're finished with the changes, create a pull request, also known as a PR
 
 - Label your PR as `ready for review`
 - Be sure to [link the issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) if your PR is related to one.
+- Run `pytest` and make sure all tests passes and `ruff check --fix` to format your code 
 
 Change may be required by the team before merging. If it’s the case, [suggestions](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request) or comments will be given directly on the PR. It will also be labeled `change needed`. 
 
