@@ -187,11 +187,11 @@ grace
 
 ## Model
 
-[Model](https://github.com/Code-Society-Lab/grace/wiki/Model)
+[Grace Framework - Creating a Database Model](https://github.com/Code-Society-Lab/grace-framework/wiki/Getting-Started#creating-a-database-model)
 
 ## Migration
 
-[Migration](https://github.com/Code-Society-Lab/grace/wiki/Migration)
+[Grace Framework - Database Migrations](https://github.com/Code-Society-Lab/grace-framework/wiki/Getting-Started#database-migrations)
 
 # Contributing
 
