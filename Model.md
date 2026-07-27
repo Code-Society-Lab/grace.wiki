@@ -1,0 +1,1 @@
+https://github.com/Code-Society-Lab/grace-framework/wiki/Getting-Started#creating-a-database-model
