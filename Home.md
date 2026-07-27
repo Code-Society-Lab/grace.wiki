@@ -270,7 +270,7 @@ Here are a few helpful tutorials to get started with Git, GitHub, and contributi
   - [Documentation](https://www.sqlite.org/docs.html)
   - [Download](https://www.sqlite.org/download.html)
 - [SQLModel Toolkit](https://github.com/Code-Society-Lab/sqlmodel-toolkit)
-- [SQLModel(https://sqlmodel.tiangolo.com/)
+- [SQLModel](https://sqlmodel.tiangolo.com/)
 - [SQLAlchemy](https://www.sqlalchemy.org/)
 - [Alembic](https://alembic.sqlalchemy.org/en/latest/)
 
