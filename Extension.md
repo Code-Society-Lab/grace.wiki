@@ -96,3 +96,6 @@ class SimpleCalculatorCog(Cog):
 async def setup(bot):
     await bot.add_cog(SimpleCalculatorCog(bot))
 ```
+
+Resource:
+- [Grace Framework - Creating a Cog](https://github.com/Code-Society-Lab/grace-framework/wiki/Getting-Started#creating-a-cog)
